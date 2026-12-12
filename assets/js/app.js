@@ -1,6 +1,6 @@
 /* ==========================================================================
    WEBSITE QUÀ TẶNG TRI ÂN — PGS.TS. TRƯƠNG VĂN VỸ
-   4D 6-Page Navigation · Audio "Tay Trái Chỉ Trăng" · Lightbox · A-/A+
+   4D 6-Page Navigation · Audio "Triệu đoá hoa hồng (Миллион алых роз)" · Lightbox · A-/A+
    ========================================================================== */
 
 (function () {
@@ -106,7 +106,7 @@
   }
 
   /* ========================================================================
-     2. AUDIO CONTROLLER ("TAY TRÁI CHỈ TRĂNG" + AUTOMATIC BACKUP FALLBACK)
+     2. AUDIO CONTROLLER ("TRIỆU ĐOÁ HOA HỒNG" TIẾNG NGA + AUTOMATIC BACKUP)
      ======================================================================== */
   function updateMusicUI(playing) {
     isMusicPlaying = playing;
@@ -149,7 +149,7 @@
         .catch(() => {
           if (!usedBackupAudio) {
             usedBackupAudio = true;
-            bgMusic.src = 'assets/audio/tay-trai-chi-trang-backup.mp3';
+            bgMusic.src = 'assets/audio/trieu-doa-hoa-hong-russian-backup.mp3';
             bgMusic.load();
             bgMusic.play()
               .then(() => {
@@ -170,7 +170,7 @@
     if (!bgMusic) return;
     if (bgMusic.paused) {
       startMusic();
-      showToast('Đang phát giai điệu “Tay Trái Chỉ Trăng”');
+      showToast('Đang phát “Triệu đoá hoa hồng” (Миллион алых роз)');
     } else {
       bgMusic.pause();
       updateMusicUI(false);
@@ -182,7 +182,7 @@
     bgMusic.addEventListener('error', () => {
       if (!usedBackupAudio) {
         usedBackupAudio = true;
-        bgMusic.src = 'assets/audio/tay-trai-chi-trang-backup.mp3';
+        bgMusic.src = 'assets/audio/trieu-doa-hoa-hong-russian-backup.mp3';
         bgMusic.load();
       }
     });
