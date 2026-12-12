@@ -351,17 +351,20 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 10px;
   margin: 4px auto 8px;
-  padding: 7px 16px;
+  padding: 8px 18px;
   border-radius: 999px;
   background: rgba(20, 54, 50, 0.06);
   border: 1px solid rgba(20, 54, 50, 0.1);
-  font-size: 14.5px;
+  font-size: 14px;
+  line-height: 1.45;
   color: var(--jade-deep);
+  max-width: 100%;
 }
 
 .music-dot {
+  flex-shrink: 0;
   width: 8px;
   height: 8px;
   border-radius: 50%;
